@@ -1,0 +1,5 @@
+streamlit>=1.65.0,<2.0
+openseespy>=3.7.1,<4.0
+numpy>=1.26,<3.0
+pandas>=2.1,<4.0
+altair>=6.0,<7.0
